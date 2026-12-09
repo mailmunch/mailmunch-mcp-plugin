@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "mailmunch": { "type": "http", "url": "https://mcp.mailmunch.com/mcp" }
+  }
+}

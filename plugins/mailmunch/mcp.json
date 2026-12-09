@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "mailmunch": {
+      "type": "streamable-http",
+      "url": "https://mcp.mailmunch.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://dashboard.mailmunch.com/oauth/authorize",
+            "tokenUrl": "https://graphql-widget.mailmunch.com/oauth/token",
+            "registrationUrl": "https://graphql-widget.mailmunch.com/oauth/register",
+            "client": { "mode": "dcr" },
+            "defaultScopes": ["read", "draft"]
+          }
+        }
+      }
+    }
+  }
+}

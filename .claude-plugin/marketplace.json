@@ -1,0 +1,8 @@
+{
+  "name": "mailmunch",
+  "owner": { "name": "MailMunch" },
+  "description": "MailMunch for Claude, ChatGPT and Codex",
+  "plugins": [
+    { "name": "mailmunch", "source": "./plugins/mailmunch", "description": "Run your MailMunch email marketing from chat: contacts, lists, segments, sign-up forms, landing pages, emails, automations and reports." }
+  ]
+}

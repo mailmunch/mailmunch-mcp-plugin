@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mailmunch",
+  "version": "0.2.0",
+  "description": "Run your MailMunch email marketing from chat: contacts, lists, segments, sign-up forms, landing pages, emails, automations and reports.",
+  "author": { "name": "MailMunch", "url": "https://www.mailmunch.com" },
+  "homepage": "https://www.mailmunch.com",
+  "license": "MIT",
+  "keywords": ["email marketing", "newsletter", "sign-up forms", "popups", "landing pages", "email automation", "subscribers"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "interface": {
+        "displayName": "MailMunch",
+        "shortDescription": "Email marketing and sign-ups",
+        "longDescription": "Connect your MailMunch account to run email marketing from chat. Find and segment contacts, build sign-up forms, popups and landing pages from a template or a description, draft newsletters, welcome emails and automations, and read how your emails and forms perform.\n\nEverything you create starts as a draft that stays switched off. Sending a broadcast or switching a form, page or automation on always shows you a plan first and waits for your clear yes. When you connect, you choose which MailMunch sites the app may reach and whether it may only see your account, make drafts, or also send and switch things on. You can change or remove that access any time in MailMunch under Connected apps.",
+        "developerName": "MailMunch",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://www.mailmunch.com",
+        "privacyPolicyURL": "https://legal.mailmunch.com/privacy/",
+        "termsOfServiceURL": "https://legal.mailmunch.com/terms-of-service/",
+        "defaultPrompt": [
+          "How did my last MailMunch newsletter perform?",
+          "Add a MailMunch popup with a welcome email for new subscribers",
+          "Build a MailMunch landing page for my spring sale"
+        ],
+        "brandColor": "#0157FF",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

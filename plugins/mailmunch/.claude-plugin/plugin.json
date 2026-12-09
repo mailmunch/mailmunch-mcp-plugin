@@ -1,0 +1,22 @@
+{
+  "name": "mailmunch",
+  "displayName": "MailMunch",
+  "version": "0.2.0",
+  "description": "Run your MailMunch email marketing from chat: contacts, lists, segments, sign-up forms, landing pages, emails, automations and reports.",
+  "author": {
+    "name": "MailMunch",
+    "url": "https://www.mailmunch.com"
+  },
+  "homepage": "https://www.mailmunch.com",
+  "repository": "https://github.com/mailmunch/mailmunch-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email marketing",
+    "newsletter",
+    "sign-up forms",
+    "popups",
+    "landing pages",
+    "automation"
+  ],
+  "privacyPolicyUrl": "https://legal.mailmunch.com/privacy/"
+}
