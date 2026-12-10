@@ -4,9 +4,6 @@ Run your [Mailmunch](https://www.mailmunch.com) email marketing by asking your A
 segment contacts, build sign-up forms, popups and landing pages, draft newsletters and welcome emails,
 set up automations, and read your reports.
 
-> **Access is opening soon.** The Mailmunch server is live but not yet open to every account. Until
-> it is, connecting may show "Page not found".
-
 ## What's inside
 
 - **Mailmunch connector**: connects your assistant to `https://mcp.mailmunch.com/mcp`. You sign in
@@ -36,6 +33,32 @@ choose which sites it may reach and what it may do:
 
 Change the sites or lower the permission, or disconnect, any time in Mailmunch under
 **My Account > Connected apps**.
+
+## What the Mailmunch tools can do
+
+Most tools only read your account or make drafts that stay switched off. These tools act for real,
+and only when you gave the connection the **Send and switch things on** permission. Each one first
+shows you a plan, and does nothing until you say yes:
+
+- **Send email**: send or schedule a broadcast (`send_broadcast`), resend a broadcast to people who
+  didn't open it (`resend_to_non_openers`), and cancel a scheduled broadcast
+  (`cancel_scheduled_broadcast`). A test email (`send_test_email`) only goes to your site's own verified sender addresses, never to
+  contacts.
+- **Publish**: switch a sign-up form or popup, landing page, automation, drip series or welcome
+  email on or off (`switch_form`, `switch_landing_page`, `switch_journey`, `switch_drip_series`,
+  `switch_welcome_email`), add display rules to a form (`add_form_display_rule`), and create discount
+  coupons (`create_coupon`).
+- **Delete, permanently**: delete a contact, list, tag, segment, form, email, automation or landing
+  page (`delete_item`); delete a whole site with everything in it (`delete_site`, account owner
+  only); remove a sending or landing page domain (`remove_domain`) or tracking domain
+  (`remove_tracking_domain`); delete an unused team role (`delete_role`). These can't be undone.
+- **Change who has access**: invite a team member (`invite_team_member`, which emails them), resend
+  an invitation, change a member's role (`change_member_role`), create or edit roles (`save_role`),
+  and remove a member's access (`remove_team_member`).
+- **Move contact data**: import contacts (`import_contacts`) and export them to a file
+  (`export_contacts`).
+
+None of the tools take payments or change your Mailmunch plan or billing.
 
 ## Install
 
