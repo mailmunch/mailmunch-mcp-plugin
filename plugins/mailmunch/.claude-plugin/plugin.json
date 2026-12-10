@@ -18,5 +18,8 @@
     "landing pages",
     "automation"
   ],
-  "privacyPolicyUrl": "https://legal.mailmunch.com/privacy/"
+  "privacyPolicyUrl": "https://legal.mailmunch.com/privacy/",
+  "termsOfServiceUrl": "https://legal.mailmunch.com/terms-of-service/",
+  "documentationUrl": "https://www.mailmunch.com/ai",
+  "supportUrl": "mailto:support@mailmunch.com"
 }
