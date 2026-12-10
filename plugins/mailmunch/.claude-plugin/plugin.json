@@ -1,7 +1,7 @@
 {
   "name": "mailmunch",
   "displayName": "Mailmunch",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Run your Mailmunch email marketing from chat: contacts, lists, segments, sign-up forms, landing pages, emails, automations and reports.",
   "author": {
     "name": "Mailmunch",

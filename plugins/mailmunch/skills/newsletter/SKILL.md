@@ -12,6 +12,5 @@ description: Plan, write and send a newsletter or one-off broadcast email with M
    - A verified sender address (`list_senders`; `add_sender` if none).
    - Subject, preview text and a clear call to action.
    - `send_test_email` to the user's own address.
-   - If they want, `start_ab_test` to compare two subject lines.
 5. **Send or schedule.** Only when the user clearly asks, call `send_broadcast`. It first returns a plan (audience size, time, subject): show it in plain words and wait for a clear yes before confirming. Sending can't be undone. A scheduled send can be stopped with `cancel_scheduled_broadcast`.
 6. **Afterwards.** Offer to check results with `get_email_report` a day later, and `resend_to_non_openers` if the user wants a second try.

@@ -9,8 +9,8 @@ description: Explain how the user's Mailmunch emails, forms, automations and lis
 2. **Explain in plain words.** Lead with the one or two numbers that matter for the user's question, compare with their own recent results rather than generic benchmarks, and say when numbers are too small to draw conclusions.
 3. **If a number is unavailable**, say so; don't treat it as zero.
 4. **Suggest next steps** that the user can do with Mailmunch, for example:
-   - Low opens: test two subject lines with `start_ab_test` next time, or check the sender address.
+   - Low opens: a clearer, more specific subject line next time, or check the sender address.
    - Good opens but few clicks: one clear call to action, higher up in the email.
    - Many sign-ups but weak first emails: improve the welcome email.
-   - Slow list growth: a popup or landing page with a clear offer.
+   - Slow list growth: a popup or landing page with a clear offer; `set_up_ab_test` can try two versions of a form or landing page.
 5. Offer a chart of the numbers if it helps the user see the trend.

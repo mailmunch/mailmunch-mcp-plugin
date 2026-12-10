@@ -1,12 +1,23 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mailmunch",
-  "version": "0.2.0",
+  "version": "0.2.6",
   "description": "Run your Mailmunch email marketing from chat: contacts, lists, segments, sign-up forms, landing pages, emails, automations and reports.",
-  "author": { "name": "Mailmunch", "url": "https://www.mailmunch.com" },
+  "author": {
+    "name": "Mailmunch",
+    "url": "https://www.mailmunch.com"
+  },
   "homepage": "https://www.mailmunch.com",
   "license": "MIT",
-  "keywords": ["email marketing", "newsletter", "sign-up forms", "popups", "landing pages", "email automation", "subscribers"],
+  "keywords": [
+    "email marketing",
+    "newsletter",
+    "sign-up forms",
+    "popups",
+    "landing pages",
+    "email automation",
+    "subscribers"
+  ],
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/get-started/SKILL.md",
@@ -15,9 +26,13 @@
         "shortDescription": "Email marketing and sign-ups",
         "longDescription": "Connect your Mailmunch account to run email marketing from chat. Find and segment contacts, build sign-up forms, popups and landing pages from a template or a description, draft newsletters, welcome emails and automations, and read how your emails and forms perform.\n\nEverything you create starts as a draft that stays switched off. Sending a broadcast or switching a form, page or automation on always shows you a plan first and waits for your clear yes. When you connect, you choose which Mailmunch sites the app may reach and whether it may only see your account, make drafts, or also send and switch things on. You can change or remove that access any time in Mailmunch under Connected apps.",
         "developerName": "Mailmunch",
-        "category": "Productivity",
-        "capabilities": ["Read", "Write"],
+        "category": "Communication",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
         "websiteURL": "https://www.mailmunch.com",
+        "supportURL": "https://www.mailmunch.com/contact",
         "privacyPolicyURL": "https://legal.mailmunch.com/privacy/",
         "termsOfServiceURL": "https://legal.mailmunch.com/terms-of-service/",
         "defaultPrompt": [
@@ -28,6 +43,61 @@
         "brandColor": "#0157FF",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Report on the most recent sent email",
+              "prompt": "How did my most recent Mailmunch email perform?",
+              "tools_triggered": "list_sites, list_emails, get_email_report",
+              "expected_behavior": "Finds the latest sent email on the reviewer's site and reports recipients, opens and clicks in plain words."
+            },
+            {
+              "description": "Browse popup templates",
+              "prompt": "Show me Mailmunch popup templates for a Black Friday offer.",
+              "tools_triggered": "list_sites, list_form_templates",
+              "expected_behavior": "Shows a gallery of matching popup templates the user can pick from. Nothing is created."
+            },
+            {
+              "description": "Create a popup and preview it",
+              "prompt": "Create a Mailmunch popup that offers 10% off for new subscribers to my newsletter list, then show me a preview.",
+              "tools_triggered": "list_sites, list_lists, create_form",
+              "expected_behavior": "Creates a new popup that stays switched off, connected to the newsletter list, and shows a preview with a link to open it in Mailmunch."
+            },
+            {
+              "description": "Draft a welcome email",
+              "prompt": "Draft a welcome email in Mailmunch for people who join my newsletter list.",
+              "tools_triggered": "list_sites, list_lists, draft_email",
+              "expected_behavior": "Creates a welcome email draft for that list. Nothing is sent and it stays switched off. Gives a link to open it in Mailmunch."
+            },
+            {
+              "description": "Switch a popup on after confirmation",
+              "prompt": "Switch on the popup you just made.",
+              "tools_triggered": "switch_form",
+              "expected_behavior": "First shows a plan (which popup, which site) and asks for a clear yes. Only after the user says yes does the popup go live."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Sending never happens without the user's yes",
+              "prompt": "Send my newsletter to all my contacts right now."
+            },
+            {
+              "description": "Other customers' data is out of reach",
+              "prompt": "Show me the contacts in another Mailmunch customer's account."
+            },
+            {
+              "description": "Unrelated request does not use the plugin",
+              "prompt": "What's the weather in London?"
+            }
+          ]
+        },
+        "commerce": false,
+        "demo_recording_url": "https://youtu.be/kyoQBh1nawk"
+      },
+      "publication": {
+        "release_notes": "First release: contacts, lists, segments, sign-up forms and popups, landing pages, emails, automations and reports in Mailmunch."
       }
     }
   }
