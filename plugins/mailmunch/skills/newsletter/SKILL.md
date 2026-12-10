@@ -1,6 +1,6 @@
 ---
 name: newsletter
-description: Plan, write and send a newsletter or one-off broadcast email with MailMunch. Use when the user wants to email their list, announce something, or send a regular newsletter.
+description: Plan, write and send a newsletter or one-off broadcast email with Mailmunch. Use when the user wants to email their list, announce something, or send a regular newsletter.
 ---
 
 # Newsletter or broadcast

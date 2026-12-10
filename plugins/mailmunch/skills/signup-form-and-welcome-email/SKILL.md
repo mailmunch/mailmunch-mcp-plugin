@@ -1,6 +1,6 @@
 ---
 name: signup-form-and-welcome-email
-description: Set up a sign-up form or popup on the user's website plus a welcome email or welcome series in MailMunch. Use when the user wants to grow their list, add a popup, or greet new subscribers.
+description: Set up a sign-up form or popup on the user's website plus a welcome email or welcome series in Mailmunch. Use when the user wants to grow their list, add a popup, or greet new subscribers.
 ---
 
 # Sign-up form and welcome email
@@ -15,5 +15,5 @@ Goal: a form that collects sign-ups into a list, a welcome email (or short serie
    - Show the result with the form preview and adjust with `edit_form` until the user is happy.
 4. **Welcome email.** Create it with `draft_email` (kind welcome) for the same list, or `draft_drip_series` / `draft_journey` (trigger: joined the list) for a series. Write it in the user's voice; keep the first email short and deliver anything promised on the form.
 5. **Test.** Offer `send_test_email` to the user's own address.
-6. **Install.** `get_install_code` and explain where it goes (for example the site header, or the MailMunch app for their platform).
+6. **Install.** `get_install_code` and explain where it goes (for example the site header, or the Mailmunch app for their platform).
 7. **Switch on.** Only when the user clearly says so, use `switch_form`, and `switch_welcome_email`, `switch_drip_series` or `switch_journey` for the emails. These tools first return a plan: show it in plain words and wait for a clear yes before confirming.

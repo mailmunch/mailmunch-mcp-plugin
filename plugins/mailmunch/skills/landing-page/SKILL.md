@@ -1,11 +1,11 @@
 ---
 name: landing-page
-description: Build a landing page in MailMunch from a description or a template, preview it, and publish it. Use when the user wants a launch page, lead magnet page, waitlist or offer page that collects sign-ups.
+description: Build a landing page in Mailmunch from a description or a template, preview it, and publish it. Use when the user wants a launch page, lead magnet page, waitlist or offer page that collects sign-ups.
 ---
 
 # Landing page
 
-A MailMunch landing page collects sign-ups into a list, is hosted by MailMunch, and opens in the MailMunch page builder for later edits.
+A Mailmunch landing page collects sign-ups into a list, is hosted by Mailmunch, and opens in the Mailmunch page builder for later edits.
 
 1. **Brief.** Ask for the purpose, the offer, the audience, and the list that sign-ups should join (`list_lists`).
 2. **Start point.** Show designs with `list_landing_page_templates`, or build from the description with `create_landing_page` without a template. Use the user's words, brand colours and pictures (`upload_image`).

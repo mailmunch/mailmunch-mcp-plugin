@@ -1,10 +1,10 @@
 {
   "name": "mailmunch",
-  "displayName": "MailMunch",
+  "displayName": "Mailmunch",
   "version": "0.2.0",
-  "description": "Run your MailMunch email marketing from chat: contacts, lists, segments, sign-up forms, landing pages, emails, automations and reports.",
+  "description": "Run your Mailmunch email marketing from chat: contacts, lists, segments, sign-up forms, landing pages, emails, automations and reports.",
   "author": {
-    "name": "MailMunch",
+    "name": "Mailmunch",
     "url": "https://www.mailmunch.com"
   },
   "homepage": "https://www.mailmunch.com",
