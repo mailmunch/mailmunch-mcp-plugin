@@ -19,7 +19,7 @@ set up automations, and read your reports.
   - `email-reports`: explain results and suggest what to improve
 
 The same skills are used by the Claude plugin (`.claude-plugin/`) and the ChatGPT and Codex plugin
-(`plugin.json` and `mcp.json`).
+(`openai/plugin.json` and `openai/mcp.json`).
 
 ## Connecting and permissions
 
@@ -58,8 +58,8 @@ and Mailmunch's own server at `mcp.mailmunch.com`. See the
 
 ## Building the ChatGPT and Codex package
 
-`scripts/build-openai-zip.sh` zips `plugin.json`, `mcp.json`, `skills/`, `assets/` and `LICENSE`
-from `plugins/mailmunch` into `dist/mailmunch-openai-plugin-<version>.zip`.
+`scripts/build-openai-zip.sh` zips `openai/plugin.json`, `openai/mcp.json` and `openai/assets/` with the
+shared `skills/` and `LICENSE` from `plugins/mailmunch` into `dist/mailmunch-openai-plugin-<version>.zip`.
 
 ## Support
 
